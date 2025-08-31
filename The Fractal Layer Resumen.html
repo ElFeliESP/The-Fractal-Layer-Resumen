@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Fractal Layer</title>
+  <style>
+    :root{
+      --bg:#0a0a0a;
+      --fg:#f5f5f5;
+      --muted:#b9b9b9;
+      --accent:#09f;
+      --card:#111;
+      --edge:#1a1a1a;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%}
+    body{
+      background: radial-gradient(1000px 600px at 100% 0%, #0d0d18 0%, var(--bg) 50%) fixed;
+      color:var(--fg);
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Apple Color Emoji","Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+      line-height:1.6;
+      letter-spacing:.1px;
+    }
+    .wrap{max-width:1400px;margin:auto;padding:32px 40px 56px}
+    header{
+      text-align:center;
+      padding:28px 16px;
+      border:1px solid var(--edge);
+      background:linear-gradient(180deg, #0e0e15 0%, #0a0a0a 100%);
+      border-radius:20px;
+      box-shadow:0 0 40px rgba(0,0,0,.35), inset 0 0 80px rgba(0, 153, 255, .05);
+    }
+    h1{
+      margin:0 0 6px;
+      font-size:clamp(28px, 4.6vw, 56px);
+      line-height:1.05;
+      text-transform:uppercase;
+      letter-spacing:.06em;
+    }
+    .subtitle{
+      color:var(--muted);
+      font-size:clamp(14px, 1.9vw, 18px);
+    }
+    h2{
+      margin:36px 0 12px;
+      font-size:clamp(22px, 3vw, 30px);
+      line-height:1.2;
+      border-left:6px solid var(--accent);
+      padding-left:12px;
+      text-shadow:0 0 10px rgba(0,153,255,.25);
+    }
+    p{margin:10px 0}
+    .card{
+      background:var(--card);
+      border:1px solid var(--edge);
+      border-radius:16px;
+      padding:18px 18px;
+      margin:16px 0;
+      box-shadow:0 6px 24px rgba(0,0,0,.35);
+    }
+    .links{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+      gap:12px;
+      margin:10px 0 0;
+    }
+    .link{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      background:#0b0b0f;
+      border:1px solid #1a1f2a;
+      border-radius:14px;
+      padding:14px 14px;
+      text-decoration:none;
+      color:var(--fg);
+      transition:transform .12s ease, border-color .12s ease, background .12s ease;
+      position:relative;
+      overflow:hidden;
+    }
+    .link:hover{
+      transform:translateY(-2px);
+      border-color:rgba(0,153,255,.6);
+      background:linear-gradient(90deg, rgba(0,153,255,.08), rgba(0,0,0,0));
+    }
+    .link .emoji{font-size:22px;flex:0 0 auto;filter:drop-shadow(0 0 6px rgba(0,153,255,.35))}
+    .link .text b{display:block}
+    .link small{color:var(--muted)}
+    .hr{
+      height:1px;background:linear-gradient(90deg, rgba(255,255,255,.0), rgba(255,255,255,.2), rgba(255,255,255,.0));
+      margin:28px 0;
+    }
+    .meta{
+      color:var(--muted);
+      font-size:14px;
+      text-align:center;
+      margin-top:22px;
+    }
+    .glow{
+      position:absolute; inset:-60px;
+      background:radial-gradient(350px 240px at 10% 0%, rgba(0,153,255,.07), transparent 60%);
+      pointer-events:none;
+    }
+    .badge{
+      display:inline-block;
+      font-size:12px;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      color:#a6d9ff;
+      background:rgba(0,153,255,.12);
+      border:1px solid rgba(0,153,255,.3);
+      padding:4px 10px;
+      border-radius:999px;
+      margin-top:10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>THE FRACTAL LAYER</h1>
+      <div class="subtitle">Historia Completa</div>
+      <div class="badge">El_Feli_ESP</div>
+    </header>
+
+    <div class="hr"></div>
+
+    <section class="card">
+      <h2>1912, Origen de FATE</h2>
+      <p>En 1912, el doctor Charles Edward Holloway funda en Inglaterra la organización privada FATE (Foresight & Anomalous Tracking Enclave).</p>
+      <div class="links">
+        <a class="link" href="https://sites.google.com/view/fate-web/info" target="_blank" rel="noopener">
+          <span class="emoji">👉</span>
+          <span class="text">
+            <b>Origen de FATE</b>
+            <small>Archivo informativo del proyecto</small>
+          </span>
+          <span class="glow"></span>
+        </a>
+      </div>
+      <p>Holloway era un hombre serio y devoto a su trabajo. La misión de FATE era estudiar fenómenos extraños, aunque pronto descubrirían algo mucho mayor: la existencia de un mundo alternativo, superpuesto al nuestro pero en un plano distinto de la realidad. Este nuevo plano sería bautizado como “The Fractal Layer”.</p>
+      <div class="links">
+        <a class="link" href="https://sites.google.com/view/fate-web/fractal-layer" target="_blank" rel="noopener">
+          <span class="emoji">➡️</span>
+          <span class="text">
+            <b>Archivo sobre The Fractal Layer</b>
+            <small>Descripción del plano fractal</small>
+          </span>
+          <span class="glow"></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Tras la Gran Guerra</h2>
+      <p>Tras la Primera Guerra Mundial, Inglaterra empezó a financiar parte del proyecto, con la condición de que, si FATE lograba desarrollar algún tipo de arma a partir de sus investigaciones, debería entregarla al gobierno británico. Holloway aceptó, aunque su verdadera pasión era resolver el misterio de este nuevo plano de la realidad, no ganar guerras. El apoyo económico y científico, sin embargo, fue invaluable para su organización.</p>
+      <p>Durante la Gran Guerra, su sobrino Jonathan quedó huérfano y pasó a vivir con él. En paralelo, Holloway mantenía una relación obsesiva con Abigail, una joven abogada ambiciosa que acabaría ganándose su confianza hasta convertirse en la subdirectora de FATE.</p>
+    </section>
+
+    <section class="card">
+      <h2>Los primeros avances</h2>
+      <p>Los investigadores de FATE descubrieron que ciertos datos y energías lograban cruzar de un plano a otro gracias a las tecnologías humanas recién inventadas: radiofrecuencias, partículas de alta velocidad, radiación… estos canales servían como puentes improvisados entre ambos mundos.</p>
+      <p>Fue entonces cuando encontraron a la primera entidad del Fractal Layer: Shadowman.</p>
+      <div class="links">
+        <a class="link" href="https://sites.google.com/view/fate-web/shadow-man" target="_blank" rel="noopener">
+          <span class="emoji">➡️</span>
+          <span class="text">
+            <b>Archivo de Shadowman</b>
+            <small>Entidad radiofónica, sonrisa imposible</small>
+          </span>
+          <span class="glow"></span>
+        </a>
+      </div>
+      <p>Shadowman obtenía energía de las radiofrecuencias y solo podía manifestarse en el mundo real interfiriendo con radios humanas. Al principio se limitaba a reproducir sonidos distorsionados, pero con el tiempo aprendió inglés, se volvió sociable y hasta desarrolló un extraño carisma. Era capaz de imitar voces humanas inexistentes, lo que lo hacía perturbador y fascinante a la vez.</p>
+      <p>Aunque no podía manifestarse en el mundo físico, podía modificar radios para que transmitieran lo que él quería, incluso su propia voz artificial, además de alterar el panel de las radios para que en vez de números, mostraran una sonrisa perturbadora que sería el símbolo de Shadowman.</p>
+      <p>Shadowman pasaba largas horas en el Black Cat, un bar lleno de radios, donde aprendía del comportamiento humano. Los clientes pensaban que las radios estaban rotas, pero cuando FATE descubrió lo que ocurría, Holloway y Abigail viajaron a EE.UU., compraron las radios y empezaron a entrevistarlo directamente.</p>
+      <div class="links">
+        <a class="link" href="https://en.wikipedia.org/wiki/Black_Cat_Bar" target="_blank" rel="noopener">
+          <span class="emoji">👉</span>
+          <span class="text">
+            <b>Wikipedia del Black Cat</b>
+            <small>Bar histórico de radios</small>
+          </span>
+          <span class="glow"></span>
+        </a>
+      </div>
+      <p>Durante ese tiempo, Shadowman también habló en secreto con Jonathan, el sobrino de Holloway. Encantado por la inocencia del niño, lo apodó cariñosamente “Little Man”, nombre que mantendría como algo especial. Jonathan también le apodaría a él como "Shadowman" por primera vez.</p>
+    </section>
+
+    <section class="card">
+      <h2>1938 – El año que lo cambió todo</h2>
+      <p>La Segunda Guerra Mundial se aproximaba, y el gobierno británico presionó a Holloway para que entregara un arma derivada de sus investigaciones. FATE había conseguido una reliquia de un Dimensional Bleeding: una piedra puntiaguda y radiactiva llamada Spirestone.<br>
+      (Los Dimensional Bleedings eran conexiones espontáneas entre ambos mundos, que aparecían solo unos minutos antes de colapsar con explosiones; lo más parecido a portales).</p>
+      <p>Aunque Holloway quería seguir investigando, la Spirestone se convirtió en el centro de la presión militar.</p>
+      <p>Fue entonces cuando apareció Edmund Weiss, un diplomático británico-alemán corrompido por el Reich y convertido en espía. Edmund sedujo y manipuló a Abigail, convenciéndola de traicionar a FATE. Juntos descubrieron que, si un fragmento de Spirestone era ingerido, su radiación envenenaría lentamente el cuerpo. Abigail lo administró a Holloway en secreto, y este murió en 1938.</p>
+      <p>Lo que no sabían era que una radio encendida en la cámara donde estaba la Spirestone escuchó toda la conspiración. Shadowman lo sabía. Y aunque su naturaleza no era humana, sintió algo parecido a la indignación. Decidió que se vengaría de los dos.</p>
+      <div class="links">
+        <a class="link" href="https://files.catbox.moe/qwuj15.png" target="_blank" rel="noopener">
+          <span class="emoji">👉</span>
+          <span class="text">
+            <b>Periódico</b>
+            <small>Muerte del Dr. Holloway</small>
+          </span>
+          <span class="glow"></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>La muerte de Abigail</h2>
+      <p>Tras la muerte de Holloway, Abigail heredó el control de FATE y se hizo cargo de Jonathan, que entonces tenía 9 años. Pero antes de entregar los archivos al espía Edmund, Shadowman contactó con ella a través de una radio en su casa. Fingió calma y le pidió un favor a cambio de no entregarla: recoger un objeto en un bosque cercano, llevando una radio portátil para guiarla, con la excusa de que Shadowman no podía pasar al mundo real físicamente.</p>
+      <p>En realidad, era una trampa. Shadowman había enseñado a otra entidad del Fractal Layer, que posteriormente se llamaría Darkvoid por F.A.T.E, a atravesar al mundo real. Él sí podía manifestarse físicamente y además podía manipular campos gravitacionales.</p>
+      <div class="links">
+        <a class="link" href="https://sites.google.com/view/fate-web/darkvoid" target="_blank" rel="noopener">
+          <span class="emoji">➡️</span>
+          <span class="text">
+            <b>Archivo de Darkvoid</b>
+            <small>Entidad de colapso gravitacional</small>
+          </span>
+          <span class="glow"></span>
+        </a>
+      </div>
+      <p>Darkvoid era radicalmente distinto: violento, frío, un experimentador del dolor humano. Cuando Abigail llegó al punto señalado, Darkvoid usó su poder de implosión gravitacional y destruyó su cráneo al instante.</p>
+      <div class="links">
+        <a class="link" href="https://cdn.glitch.global/a641e732-3fa8-479f-98bc-f4d085b473ee/Abigail_Death_WEB.mp4?v=1748211689296" target="_blank" rel="noopener">
+          <span class="emoji">👉</span>
+          <span class="text">
+            <b>Retransmisión de la Radio Portátil</b>
+            <small>Muerte de Abigail</small>
+          </span>
+          <span class="glow"></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>La caída de Edmund Weiss</h2>
+      <p>El espía Edmund, mucho más cauteloso, sospechó tras la desaparición de Abigail. Shadowman se comunicó con él, burlándose:<br>
+      “No te pediré nada, eres demasiado listo para eso”.</p>
+      <p>Pero luego reveló la trampa: había retransmitido sus conversaciones secretas con los alemanes directamente a las frecuencias británicas, disfrazándolo como un fallo técnico. En minutos, sirenas policiales rodeaban su casa. Edmund fue arrestado, juzgado y finalmente ahorcado en Wandsworth Prison. Shadowman contactó con él justo cuando los policías ya estaban fuera, solo para tener la última risa y asegurarse de que Edmund no podría escapar.</p>
+    </section>
+
+    <section class="card">
+      <h2>Después de las 3 muertes</h2>
+      <p>Jonathan fue enviado al orfanato St. Mary.<br>
+      FATE, mientras tanto, pasó a manos de nuevos dirigentes. Shadowman jamás fue relacionado oficialmente con los asesinatos.</p>
+      <p>Años después, Shadowman ya convertido en fan de las radios humanas, crearía una nueva emisora de radio: The Shadow Wave.</p>
+      <div class="links">
+        <a class="link" href="https://sites.google.com/view/fate-web/shadow-wave" target="_blank" rel="noopener">
+          <span class="emoji">👉</span>
+          <span class="text">
+            <b>Archivo de Shadow Wave</b>
+            <small>Emisora, jazz y estática</small>
+          </span>
+          <span class="glow"></span>
+        </a>
+      </div>
+      <p>Transmitía jazz, voces distorsionadas y canciones que parecían humanas. En 1952, FATE grabó su primera transmisión completa. Había una voz que llamaron The Announcer, aunque Shadowman lo mencionaba a veces como Mr. Voice in Off.</p>
+    </section>
+
+    <section class="card">
+      <h2>Shadowman en la era moderna</h2>
+      <p>Shadowman permaneció en segundo plano durante décadas. Al ser ciego, solo pudo “ver” cuando surgieron las transmisiones satelitales: imágenes enviadas inalámbricamente. Así, pudo explorar el mundo como nunca antes. Todo lo que se transmitiera con frecuencias o de manera inalámbrica era suyo.</p>
+      <p>En 2018, descubrió un nuevo lugar: VRChat. Allí pudo manifestarse de manera más tangible. En un mapa llamado The Black Cat, un sitio oscuro, perfecto para él y que cuyo nombre y ambiente le recordaban al Black Cat original de los años 20.</p>
+      <p>Usuarios comenzaron a verlo en rincones oscuros: una sonrisa blanca sin nametag, sin hitbox, acompañado siempre de ruido estático.</p>
+      <p>También apareció una radio extraña que no formaba parte del mapa original, sintonizada con la emisora del Shadow Wave, escondiendo secretos y puzzles para quienes quisieran descubrir el lore.</p>
+      <p>Shadowman adoraría a los humanos en ese juego, ya que no le solían tener miedo y se fascinaban con él pensando que era algún tipo de actor, y eso era justo lo que quería Shadowman, un público de humanos.</p>
+    </section>
+
+    <section class="card">
+      <h2>Otros Archivos de FATE</h2>
+      <div class="links">
+        <a class="link" href="https://sites.google.com/view/fate-web/listener" target="_blank" rel="noopener">
+          <span class="emoji">➡️</span>
+          <span class="text">
+            <b>The Listener</b>
+            <small>Observador silencioso del fractal</small>
+          </span>
+          <span class="glow"></span>
+        </a>
+        <a class="link" href="https://sites.google.com/view/fate-web/gyro" target="_blank" rel="noopener">
+          <span class="emoji">👉</span>
+          <span class="text">
+            <b>Gyro</b>
+            <small>Dinámicas inestables, rotación</small>
+          </span>
+          <span class="glow"></span>
+        </a>
+      </div>
+    </section>
+
+    <div class="meta">© FATE Archives, The Fractal Layer. Página de lectura en modo oscuro, enlaces con flechas y
